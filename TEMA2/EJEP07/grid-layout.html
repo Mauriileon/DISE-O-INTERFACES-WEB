@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Grid Layout</title>
+  <style>
+    .contenedor {
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap: 4px;
+      width: 495px;
+    }
+
+    .contenedor div {
+      background-color: gold;
+      color: white;
+      text-align: center;
+    }
+
+    .fila1 { grid-column: span 12; }
+    .fila2 { grid-column: span 6; }
+    .fila3 { grid-column: span 4; }
+    .fila4 { grid-column: span 3; }
+    .fila5 { grid-column: span 2; }
+    .fila6 { grid-column: span 1; }
+  </style>
+</head>
+<body>
+
+  <h3>GRID-LAYOUT</h3>
+
+  <div class="contenedor">
+    <div class="fila1">1</div>
+
+    <div class="fila2">2</div>
+    <div class="fila2">3</div>
+
+    <div class="fila3">4</div>
+    <div class="fila3">5</div>
+    <div class="fila3">6</div>
+
+    <div class="fila4">7</div>
+    <div class="fila4">8</div>
+    <div class="fila4">9</div>
+    <div class="fila4">10</div>
+
+    <div class="fila5">11</div>
+    <div class="fila5">12</div>
+    <div class="fila5">13</div>
+    <div class="fila5">14</div>
+    <div class="fila5">15</div>
+    <div class="fila5">16</div>
+
+    <div class="fila6">17</div>
+    <div class="fila6">18</div>
+    <div class="fila6">19</div>
+    <div class="fila6">20</div>
+    <div class="fila6">21</div>
+    <div class="fila6">22</div>
+    <div class="fila6">23</div>
+    <div class="fila6">24</div>
+    <div class="fila6">25</div>
+    <div class="fila6">26</div>
+    <div class="fila6">27</div>
+    <div class="fila6">28</div>
+  </div>
+
+</body>
+</html>

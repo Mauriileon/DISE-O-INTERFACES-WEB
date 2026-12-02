@@ -1,0 +1,18 @@
+body {
+    background-color: rgb(138, 138, 212)
+}
+
+.titulo{
+    text-transform: uppercase;
+    letter-spacing: 10px;
+    color: red;
+}
+
+.descripcion {
+    text-align: center;
+}
+
+
+.alerta {
+    text-decoration: underline;
+}

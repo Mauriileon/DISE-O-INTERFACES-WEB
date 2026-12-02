@@ -1,0 +1,13 @@
+.pantalla-log {
+height: 120px;
+max-width: 350px;
+overflow-y: auto;
+background-color:#0d1117 ;
+color: aqua;
+
+}
+
+.consola{
+    text-indent: 10px;
+white-space: nowrap ;
+}

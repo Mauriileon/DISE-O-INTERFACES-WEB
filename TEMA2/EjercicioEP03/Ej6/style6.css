@@ -1,0 +1,20 @@
+.centrado {
+    text-align: center;
+}
+
+.medalla {
+    margin: 0 auto ;
+    width: 80%;
+    max-width: 400%;
+
+}
+
+.oro {
+    border: 2px solid ;
+    border-top-color: gold;
+}
+
+.plata {
+    border:  2px solid;
+    border-color: aqua brown blue black;
+}

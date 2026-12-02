@@ -1,0 +1,169 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  line-height: 1.5;
+  color: #09131d;
+  background: #f2f4f7;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 12px;
+
+  display: flex;
+  flex-wrap: wrap;
+  row-gap: 10px;
+}
+
+header,
+nav,
+footer {
+  width: 100%;
+  color: #fff;
+  text-align: center;
+  border-radius: 4px;
+}
+
+header {
+  background: #23558c;
+  padding: 20px;
+}
+
+header h1 {
+  font-size: 1.6rem;
+}
+
+header p {
+  font-size: 0.95rem;
+  opacity: 0.9;
+}
+
+nav {
+  background: #4580c0;
+  padding: 10px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+footer {
+  background: #215185;
+  padding: 18px;
+  font-size: 0.9rem;
+}
+
+footer a {
+  color: #fff;
+}
+
+footer h2 {
+  font-size: 1.1rem;
+  margin-bottom: 6px;
+}
+
+main {
+  width: 73%;
+  background: #99bde5;
+  padding: 16px;
+  border-radius: 4px;
+}
+
+aside {
+  width: 27%;
+  background: #cfc3a4;
+  background-clip: padding-box;
+  border-left: 10px solid transparent; /* separación entre main y aside */
+  padding: 16px;
+  border-radius: 4px;
+  text-align: center;
+}
+
+aside ul {
+  list-style: none;
+}
+
+aside li {
+  margin-bottom: 10px;
+}
+
+main > h2 {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+main > p,
+main > h3,
+main > address {
+  margin-bottom: 10px;
+}
+
+main h2 {
+  font-size: 1.25rem;
+  color: #23558c;
+}
+
+main h3 {
+  font-size: 1.05rem;
+}
+
+main figure,
+main section {
+  background: #b8d3ee;
+  border-radius: 6px;
+  padding: 14px;
+  margin-bottom: 12px;
+}
+
+main section:last-child {
+  margin-bottom: 0;
+}
+
+main figure {
+  text-align: center;
+}
+
+main figure img {
+  max-width: 100%;
+  height: auto;
+}
+
+main figcaption {
+  font-size: 0.85rem;
+  margin-top: 6px;
+}
+
+main article {
+  margin-top: 10px;
+}
+
+main ul {
+  margin-left: 20px;
+}
+
+main details {
+  margin-top: 10px;
+}
+
+main summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+

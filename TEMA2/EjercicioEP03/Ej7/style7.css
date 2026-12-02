@@ -1,0 +1,25 @@
+/* 1. HERENCIA */
+.contenedor-lab {
+    color: #e0e0e0;                 /* Color del texto: lo heredan todos los descendientes */
+    font-family: Arial, sans-serif; /* Fuente: también se hereda */
+    background-color: #121212;      /* Fondo oscuro (no se hereda, solo afecta al contenedor) */
+    padding: 25px;                  /* Espacio interior */
+    margin: 20px auto;              /* 20px arriba/abajo y centrado horizontalmente */
+    width: 80%;                     /* Ancho relativo a la página */
+    max-width: 600px;               /* Ancho máximo */
+}
+
+/* 2. SELECTOR COMBINADOR DE HIJO DIRECTO Y UNIVERSAL */
+.zona-sujetos > * {
+    margin-bottom: 15px;            /* Separa 15px a todos los hijos directos de .zona-sujetos (no a los nietos) */
+}
+
+/* 3. COMBINADOR GENERAL DE HERMANOS (~) */
+.palanca ~ .mutante {
+    color: #00ff66;                 /* Texto verde fosforito */
+    font-weight: bold;              /* Negrita */
+    border-left: 4px solid #00ff66; /* Línea verde a la izquierda */
+    padding-left: 10px;             /* Separa el texto de la línea */
+    display: block;                 /* Ocupa toda la línea (así el margin-bottom de la regla 2 sí se nota) */
+}
+/* Afecta a los .mutante que son hermanos POSTERIORES de .palanca (aunque no estén justo detrás) */
