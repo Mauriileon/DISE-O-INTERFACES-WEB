@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Zapatillas | 2RUN</title>
   <meta name="description" content="Catálogo de zapatillas de running"/>
-  <link rel="stylesheet" href="estilos/catalogo.css" />
+  <link rel="stylesheet" href="styles/catalogo.css" />
 </head>
 <body>
     <header>
@@ -15,9 +15,9 @@
 
   <nav>
     <ul>
-      <li><a href="#">Zapatillas</a></li>
-      <li><a href="#">Ropa</a></li>
-      <li><a href="#">Ofertas</a></li>
+      <li><a href="catalogo.html">Zapatillas</a></li>
+      <li><a href="ropa.html">Ropa</a></li>
+      <li><a href="ofertas.html">Ofertas</a></li>
     </ul>
   </nav>
 
@@ -29,7 +29,7 @@
 </header>
 
 <main>
-  <a href="#" class="volver">← Volver</a>
+  <a href="landing.html" class="volver">← Volver</a>
   <h1>ZAPATILLAS</h1>
 
   <div class="contenido">
@@ -54,16 +54,18 @@
     <section class="productos">
 
       <article>
-        <figure>
-          <img src="img/catalogo/impulso-noir.webp" alt="Impulso Noir">
-        </figure>
-        <h3>Impulso Noir</h3>
-        <p><data value="129.95">129,95 €</data></p>
+        <a href="producto.html" aria-label="Ver Impulso Noir">
+          <figure>
+            <img src="img/catalogo/impulso-noir.webp" alt="Zapatilla Impulso Noir">
+          </figure>
+          <h3>Impulso Noir</h3>
+          <p><data value="129.95">129,95 €</data></p>
+        </a>
       </article>
 
       <article>
         <figure>
-          <img src="imagenes/catalogo/brisa-plata.jpg" alt="Brisa Plata">
+          <img src="img/catalogo/brisa-plata.jpg" alt="Brisa Plata">
         </figure>
         <h3>Brisa Plata</h3>
         <p><data value="114.90">114,90 €</data></p>
@@ -71,7 +73,7 @@
 
       <article>
         <figure>
-          <img src="imagenes/zapatilla3.jpg" alt="Destello Lima">
+          <img src="img/catalogo/destello-lima.jpg" alt="Destello Lima">
         </figure>
         <h3>Destello Lima</h3>
         <p><data value="139.95">139,95 €</data></p>
@@ -79,7 +81,7 @@
 
       <article>
         <figure>
-          <img src="imagenes/catalogo/nube-coral.jpg" alt="Nube Coral">
+          <img src="img/catalogo/nube-coral.jpg" alt="Nube Coral">
         </figure>
         <h3>Nube Coral</h3>
         <p><data value="99.90">99,90 €</data></p>
@@ -87,7 +89,7 @@
 
       <article>
         <figure>
-          <img src="imagenes/zapatilla5.jpg" alt="Sendero Oliva">
+          <img src="img/catalogo/sendero-oliva.jpg" alt="Sendero Oliva">
         </figure>
         <h3>Sendero Oliva</h3>
         <p><data value="124.95">124,95 €</data></p>
@@ -95,7 +97,7 @@
 
       <article>
         <figure>
-          <img src="imagenes/zapatilla6.jpg" alt="Rayo Azul">
+          <img src="img/catalogo/rayo-azul.jpg" alt="Rayo Azul">
         </figure>
         <h3>Rayo Azul</h3>
         <p><data value="119.90">119,90 €</data></p>
@@ -104,5 +106,17 @@
     </section>
   </div>
 </main>
+
+  <footer>
+        <a href="landing.html" class="footer-logo" aria-label="2RUN inicio">
+            <img src="img/logo.png" alt="2RUN">
+        </a>
+        <nav class="footer-menu">
+            <a href="#">Ayuda</a>
+            <a href="#">Envíos y devoluciones</a>
+            <a href="#">Privacidad</a>
+        </nav>
+    </footer>
 </body>
+
 </html>
